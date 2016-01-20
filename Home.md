@@ -12,10 +12,17 @@ or contact me, choe.hwanjin(AT)gmail.com
 ## How to use it
 
 If you have any file which looks like an image below, click the file with mouse right button.
-http://repairer.googlecode.com/svn/web/usage-001.png
+
+![Usage 1](http://repairer.googlecode.com/svn/web/usage-001.png)
+
 Now, you can see suggested filename in the context menu. If the suggested file name is meaningful to you, select it.
-http://repairer.googlecode.com/svn/web/usage-002.png
+
+![Usage 2](http://repairer.googlecode.com/svn/web/usage-002.png)
+
 Or you still don't see any meaning full name, then go to the "Select filename" menu. You can see some other suggestions as submenus.
-http://repairer.googlecode.com/svn/web/usage-003.png
+
+![Usage 3](http://repairer.googlecode.com/svn/web/usage-003.png)
+
 The above examples are in Korean and Chinese, but this extension may work in other locales. See this Russian example:
-http://repairer.googlecode.com/svn/web/usage-ru.png
+
+![Usage 4](http://repairer.googlecode.com/svn/web/usage-ru.png)
